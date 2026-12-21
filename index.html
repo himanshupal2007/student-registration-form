@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <div class="logo">🎓</div>
+        <h1>Student Registration</h1>
+        <p>Join us and start your learning journey!</p>
+    </div>
+
+    <form action="submit.php" method="post">
+
+        <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" name="fullname"
+            placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" name="email"
+            placeholder="example@gmail.com" required>
+        </div>
+
+        <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" name="phone"
+            placeholder="Enter phone number"
+            pattern="[0-9]{10}" required>
+        </div>
+
+        <div class="form-group">
+            <label>Date of Birth</label>
+            <input type="date" name="dob" required>
+        </div>
+
+        <div class="form-group">
+            <label>Gender</label>
+            <select name="gender" required>
+                <option value="">Choose Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Select Course</label>
+            <select name="course" required>
+                <option value="">Choose Your Course</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Tech</option>
+                <option>MCA</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Address</label>
+            <textarea name="address"
+            placeholder="Enter your full address"
+            required></textarea>
+        </div>
+
+        <div class="buttons">
+            <button type="submit" class="register">
+                Register Now →
+            </button>
+
+            <button type="reset" class="reset">
+                Reset Form
+            </button>
+        </div>
+
+        <p class="footer">
+            © 2026 Student Registration Portal
+        </p>
+
+    </form>
+</div>
+
+</body>
+</html>
